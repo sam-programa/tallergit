@@ -1,8 +1,8 @@
 def main():
-nombre = input("Como te llamas: ")
-print("Hola",nombre, "bienvenido a Python")
+    nombre = input("Como te llamas: ")
+    print("Hola",nombre, "bienvenido a Python") 
 
-print("""
+    print("""
 .----------------------------.
 |\ /\ /\ /\ /\ /\ /\ /|
 | )( )( )( )( )( )( )( |
@@ -18,5 +18,4 @@ print("""
 '----------------------------'
 """)
 if __name__ == "__main__":
-main()
-
+    main()
